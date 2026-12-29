@@ -1,6 +1,6 @@
 module crack-archive
 
-go 1.19
+go 1.22
 
 require (
 	github.com/cheggaaa/pb/v3 v3.1.0
@@ -11,7 +11,7 @@ require (
 
 require (
 	github.com/VividCortex/ewma v1.1.1 // indirect
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
 	github.com/bodgit/sevenzip v1.4.0 // indirect
 	github.com/bodgit/windows v1.0.1 // indirect
