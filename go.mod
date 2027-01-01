@@ -1,11 +1,11 @@
 module crack-archive
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/cheggaaa/pb/v3 v3.1.0
 	go.uber.org/zap v1.24.0
-	golang.org/x/sync v0.0.0-20190911185100-cd5d95a43a6e
+	golang.org/x/sync v0.21.0
 	golift.io/xtractr v0.2.1
 )
 
@@ -32,5 +32,5 @@ require (
 	go.uber.org/multierr v1.6.0 // indirect
 	go4.org v0.0.0-20201209231011-d4a079459e60 // indirect
 	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
-	golang.org/x/text v0.5.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
